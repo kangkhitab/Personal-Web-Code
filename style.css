@@ -1,6 +1,7 @@
 /* STYLE SECTIONING TAGS */
 body {
  background-color: #edcedd; 
+  text-align: center;
 }
 
 /* STYLE TEXT */
@@ -20,7 +21,7 @@ p{
 }
 /* STYLE IMAGES */
 img{
-  max-width : 50%;
-  max-height : 50%;
+  max-width : 40%;
+  max-height : 40%%;
 }
 /* STYLE NAV BAR */
