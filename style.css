@@ -1,0 +1,26 @@
+/* STYLE SECTIONING TAGS */
+body {
+ background-color: #edcedd; 
+}
+
+/* STYLE TEXT */
+
+h1 {
+  color: #ec225f;
+  font-family : "Dancing Script" , cursive;
+  text-align : center;
+  
+}
+
+p{
+  color:#3149c4;
+   font-family : "Times New Roman" , sans-serif;
+  text-align : center;
+  font-size : 20px;
+}
+/* STYLE IMAGES */
+img{
+  max-width : 50%;
+  max-height : 50%;
+}
+/* STYLE NAV BAR */
